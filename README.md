@@ -7,6 +7,7 @@ Je cherche un **stage de développement de 8 à 10 semaines**, du **8 février a
 ## Projets
 
 - **[Recit.](https://recitapp.fr)** — application web (PWA) qui réunit objectifs, habitudes et agenda, avec une preuve photo vérifiée par IA. Supabase · Vercel · API Gemini.
+- **[SAÉ 1.02 — k plus proches voisins](https://github.com/abd-akli/sae-1.02-knn)** — classification en Python (Jupyter) : 124 élèves répartis à partir de 40 références, tests validés.
 - **[HappyHeats](https://happyheats.com)** — boutique e-commerce Shopify lancée seul : recherche produit, étude de la concurrence, campagnes Meta Ads.
 
 Le détail de chaque projet est sur mon [portfolio](https://portfolio-abd.site/stage/projets).
