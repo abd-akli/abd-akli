@@ -1,16 +1,24 @@
-## Hi there 👋
+# Abd-Al-Ghani AKLI
 
-<!--
-**abd-akli/abd-akli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en 2e année de **BUT Informatique** à l'IUT de Villetaneuse (Université Sorbonne Paris Nord).
 
-Here are some ideas to get you started:
+Je cherche un **stage de développement de 8 à 10 semaines**, du **8 février au 16 avril 2027**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projets
+
+- **[Recit.](https://recitapp.fr)** — application web (PWA) qui réunit objectifs, habitudes et agenda, avec une preuve photo vérifiée par IA. Supabase · Vercel · API Gemini.
+- **[HappyHeats](https://happyheats.com)** — boutique e-commerce Shopify lancée seul : recherche produit, étude de la concurrence, campagnes Meta Ads.
+
+Le détail de chaque projet est sur mon [portfolio](https://portfolio-abd.site/stage/projets).
+
+## Compétences
+
+- **En projet :** JavaScript · HTML & CSS · SQL / PostgreSQL (Supabase) · Git & GitHub · Vercel
+- **Vu en cours (BUT) :** Java · Python · C++ · C# · PHP
+- **Aussi :** Linux · développement assisté par IA (Claude, API Gemini)
+
+## Contact
+
+- Portfolio : [portfolio-abd.site/stage](https://portfolio-abd.site/stage)
+- LinkedIn : [abd-akli](https://www.linkedin.com/in/abd-akli-72178a375)
+- E-mail : abdalghani.aklii@gmail.com
